@@ -20,11 +20,14 @@ import com.main.model.Customer;
 public class CustomerOperationController {
 	
 	
+	
+	
 	@GetMapping("/")
 	public String showHomePage(Map<String,Object>map)
 	{
 		
 		map.put("sysdate", new Date());
+		System.out.println("CustomerOperationController.showHomePage()");
 		return "home";
 	}
 	
